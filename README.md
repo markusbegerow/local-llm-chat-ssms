@@ -6,7 +6,7 @@
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-Compatible-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![LM Studio](https://img.shields.io/badge/LM%20Studio-Supported-FF6B6B?style=for-the-badge)
-![License](https://img.shields.io/badge/License-GPLv2-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 **A powerful SSMS extension for chatting with local Large Language Models directly in SQL Server Management Studio—completely private and secure**
 
@@ -322,13 +322,17 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the GNU General Public License v2.0 (GPLv2) - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
-This means:
-- ✅ You can freely use, modify, and distribute this software
-- ✅ You must provide source code when distributing
-- ✅ Any derivative works must also be licensed under GPLv2
+Copyright © 2025-2026 Markus Begerow.
+
+- ✅ Free for personal and commercial use
+- ✅ Modification and redistribution permitted
+- ✅ No mandatory source code disclosure
+- ✅ Copyright and license notices must be retained
 - ✅ No warranty is provided
+
+See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
